@@ -1,0 +1,12 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 模型权重
+*.pth
+*.bin
+*.h5
+
+# 数据集
+data/raw/
+data/processed/
